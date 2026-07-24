@@ -6,7 +6,7 @@
 
 A hands-on project that teaches Python fundamentals and AWS cloud automation. It includes daily Jupyter notebooks and a **capstone S3 backup system** built with Python and Boto3.
 
-**Author:** [Jibbran Ali](https://github.com/JibbranAli)
+**Author:** [Jonjicjan](https://github.com/jonjicjan/Python-AWS-Automation)
 
 ---
 
@@ -436,6 +436,6 @@ This project is for learning and portfolio use. You are welcome to fork and exte
 
 ## Links
 
-- **GitHub:** [github.com/JibbranAli/Python-With_AWS-10-Days](https://github.com/JibbranAli/Python-With_AWS-10-Days)
+- **GitHub:** [github.com/jonjicjan/Python-AWS-Automation](https://github.com/jonjicjan/Python-AWS-Automation)
 - **AWS S3 Docs:** [docs.aws.amazon.com/s3](https://docs.aws.amazon.com/s3/)
 - **Boto3 Docs:** [boto3.amazonaws.com](https://boto3.amazonaws.com/v1/documentation/api/latest/index.html)
