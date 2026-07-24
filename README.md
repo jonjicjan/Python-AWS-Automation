@@ -422,7 +422,7 @@ Python-With_AWS-10-Days/
 >
 > Also worked with **EC2** and **Amazon Bedrock** through hands-on notebooks.
 >
-> GitHub: https://github.com/JibbranAli/Python-With_AWS-10-Days
+> GitHub: https://github.com/jonjicjan/Python-AWS-Automation
 >
 > #Python #AWS #CloudComputing #Boto3 #Automation
 
